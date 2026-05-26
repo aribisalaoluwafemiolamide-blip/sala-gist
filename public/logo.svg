@@ -1,0 +1,6 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SalaSchoolGist">
+  <rect width="512" height="512" rx="72" fill="#0E7A3E"/>
+  <path d="M143 360V152h86c60 0 97 34 97 84s-37 84-97 84h-39v40h-47zm47-79h35c35 0 53-16 53-45s-18-44-53-44h-35v89z" fill="#fff"/>
+  <circle cx="372" cy="184" r="34" fill="#fff" opacity=".22"/>
+  <circle cx="393" cy="311" r="52" fill="#fff" opacity=".12"/>
+</svg>
